@@ -24,3 +24,9 @@ The side-pivot spacing changes by about 123 mm over the modeled stroke, correspo
 ## Verification status
 
 These values are design calculations. A verified working-load rating would require structural checks, including arm buckling and joint strength, and documented physical tests.
+
+## Revised design report
+
+[Read the full engineering report (PDF, 16 pages)](scissor-jack-report.pdf).
+
+The proposed revision uses 200 mm arms, 12 mm pivot pins, an Rg7 drive nut and an independent mechanical lock. Its calculated unloaded height is 92.57 mm. The proposed 150 kg lifting range begins at 133.53 mm and provides 202.89 mm of travel. These figures describe an untested revision; the prototype geometry and original friction assumptions are summarized above.
